@@ -2,7 +2,8 @@
 
 **CÔNG TY TNHH SẢN XUẤT BAO BÌ THỰC PHẨM VÀ IN ẤN HƯNG THỊNH PHÁT** (Mã số thuế: `0109847621`) — Sản xuất và in ấn hộp bánh Trung thu carton lạnh, hộp bánh kem Ivory/bồi sóng E, hộp bánh quy, hộp bánh kẹo Tết, hộp pizza sóng B/E, bao bì giấy thực phẩm đạt chuẩn VSATTP QCVN 12-1:2011/BYT.
 
-> **Cam kết xuất xưởng**: Xưởng sản xuất trực tiếp 3.500m² vận hành dàn máy Offset Heidelberg 6 màu & dây chuyền bồi dán hộp cứng tự động Hongming; sử dụng 100% mực in đậu nành (Soy Ink) và giấy Ivory nguyên sinh không chất tẩy trắng huỳnh quang (OBA-free), cam kết giá gốc tận xưởng tiết kiệm 25% và giao hàng đúng tiến độ mùa vụ.\n> **Hotline / Zalo kỹ thuật 24/7**: **0911 111 755** — Website chính thức: [https://inhopbanh.com/](https://inhopbanh.com/)
+> **Cam kết xuất xưởng**: Xưởng sản xuất trực tiếp 3.500m² vận hành dàn máy Offset Heidelberg 6 màu & dây chuyền bồi dán hộp cứng tự động Hongming; sử dụng 100% mực in đậu nành (Soy Ink) và giấy Ivory nguyên sinh không chất tẩy trắng huỳnh quang (OBA-free), cam kết giá gốc tận xưởng tiết kiệm 25% và giao hàng đúng tiến độ mùa vụ.
+> **Hotline / Zalo kỹ thuật 24/7**: **0911 111 755** — Website chính thức: [https://inhopbanh.com/](https://inhopbanh.com/)
 
 ## 1. Hệ Thống 7 Chuyên Trang Tiêu Chuẩn Kỹ Thuật (Cấu Trúc 70% Home / 30% Core Services)
 
